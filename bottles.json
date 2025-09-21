@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "color": "blue",
+    "capacity": "500ml",
+    "material": "plastic",
+    "reusable": true,
+    "price": 4.99,
+    "img": "https://example.com/images/bottle-blue.png"
+  },
+  {
+    "id": 2,
+    "color": "green",
+    "capacity": "1L",
+    "material": "glass",
+    "reusable": true,
+    "price": 9.99,
+    "img": "https://example.com/images/bottle-green.png"
+  },
+  {
+    "id": 3,
+    "color": "red",
+    "capacity": "750ml",
+    "material": "stainless steel",
+    "reusable": true,
+    "price": 14.99,
+    "img": "https://example.com/images/bottle-red.png"
+  },
+  {
+    "id": 4,
+    "color": "yellow",
+    "capacity": "350ml",
+    "material": "plastic",
+    "reusable": false,
+    "price": 2.99,
+    "img": "https://example.com/images/bottle-yellow.png"
+  },
+  {
+    "id": 5,
+    "color": "black",
+    "capacity": "1.5L",
+    "material": "aluminum",
+    "reusable": true,
+    "price": 12.49,
+    "img": "https://example.com/images/bottle-black.png"
+  }
+]
